@@ -1,8 +1,8 @@
 {
   "country": "Colombia",
   "period_start": "2026-01-01",
-  "period_end": "2026-12-06",
-  "generated_at_utc": "2026-12-06T18:36:11.812288Z",
+  "period_end": "2026-12-07",
+  "generated_at_utc": "2026-12-07T23:39:45.292433Z",
   "source": "XM (Administrador del Mercado de Energía Mayorista de Colombia) — SINERGOX public API",
   "mix": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "label": "Gas",
-      "value": 13.0,
+      "value": 13.1,
       "color": "#7C8B99"
     },
     {

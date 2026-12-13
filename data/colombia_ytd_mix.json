@@ -1,8 +1,8 @@
 {
   "country": "Colombia",
   "period_start": "2026-01-01",
-  "period_end": "2026-12-12",
-  "generated_at_utc": "2026-12-12T03:06:17.470813Z",
+  "period_end": "2026-12-13",
+  "generated_at_utc": "2026-12-13T01:51:59.364860Z",
   "source": "XM (Administrador del Mercado de Energía Mayorista de Colombia) — SINERGOX public API",
   "mix": [
     {

@@ -1,33 +1,33 @@
 {
   "country": "Colombia",
-  "period_start": "2026-12-14",
-  "period_end": "2026-12-14",
-  "generated_at_utc": "2026-12-17T16:17:44.700834Z",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-15",
+  "generated_at_utc": "2026-12-18T16:04:16.624348Z",
   "source": "XM (Administrador del Mercado de Energía Mayorista de Colombia) — SINERGOX public API",
   "mix": [
     {
       "label": "Hydropower",
-      "value": 48.4,
+      "value": 50.4,
       "color": "#2E86DE"
     },
     {
       "label": "Gas",
-      "value": 24.8,
+      "value": 23.4,
       "color": "#7C8B99"
     },
     {
       "label": "Coal, wind & other",
-      "value": 15.9,
+      "value": 15.7,
       "color": "#8E44AD"
     },
     {
       "label": "Solar",
-      "value": 9.6,
+      "value": 9.2,
       "color": "#F2A93B"
     },
     {
       "label": "Biomass",
-      "value": 1.0,
+      "value": 1.1,
       "color": "#A0522D"
     },
     {
